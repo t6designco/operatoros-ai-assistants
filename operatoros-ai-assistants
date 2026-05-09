@@ -1,0 +1,8 @@
+cd "/Users/thety/Documents/Website Builder/Money Maker"
+
+git init
+git add .
+git commit -m "Build OperatorOS MVP"
+git branch -M main
+git remote add origin https://github.com/YOUR_GITHUB_USERNAME/operatoros-ai-assistants.git
+git push -u origin main
